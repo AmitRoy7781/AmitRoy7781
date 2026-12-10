@@ -8,7 +8,7 @@
 
 RAG, LLM agent-based orchestration, and reinforcement learning e.g. Group Relative Policy Optimization (GRPO).
 
-💻 I worked as an Applied Scientist Intern at Amazon Prime Video and Amazon Finance Technology during the summers of 2026 and 2025.
+💻 I worked as an Applied Scientist Intern at Amazon Prime Video and Amazon Finance Technology during summer 2026 and summer 2025 respectively.
 
 🎓 In May 2025, I obtained a Master of Science degree in Computer Science from Purdue University, West Lafayette, Indiana, USA.
 
