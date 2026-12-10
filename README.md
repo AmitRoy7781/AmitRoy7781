@@ -2,7 +2,7 @@
 
 🌎🌏🌍 I am Amit Roy.
 
-👨‍🎓 I am a PhD student at [Purdue Computer Science](https://www.cs.purdue.edu/) from the Fall 2022 to Present.
+👨‍🎓 I am a PhD candidate at [Purdue Computer Science](https://www.cs.purdue.edu/).
 
 🧐 My research focuses on personalizing LLM-focused applications through post-training e.g. 
 
